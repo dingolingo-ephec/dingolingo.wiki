@@ -23,7 +23,44 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 >*Note profs : Vous êtes libres de prendre toutes les initiatives que vous jugez pertinentes, et ce sont ces initiatives qui feront la différence.*
 
-### Les employés et leur rôles
+### Les employés
+
+| NOM          | Prénom          |
+| ------------ | --------------- |
+| AKTAMIROV    | Khasan          |
+| BEN LHAJ     | Rayane          |
+| DEVIS        | Xavier          |
+| EL MAZANI    | Mohamed Mokhtar |
+| GÉRARD       | Liam            |
+| HENRARD      | Quentin         |
+| HOEDENAEKEN  | Nicolas         |
+| MERTENS      | Corentin        |
+| STÄRKEL      | Arno            |
+| STOCQ        | Martin          |
+| VANDERMEULEN | Yann            |
+| VIER         | Clément         |
+| WILLEMS      | Julien          |
+| ZEBIRI       | Saâd            |
+### Rôles
+
+| Rôle                   | Employés                                                                                                                |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Coordinateur de Projet | Corentin MERTENS                                                                                                        |
+| Assistant coordinateur | Liam GÉRARD                                                                                                             |
+| Équipe sécurité        | **Arno STÄRKEL**\<br>Saad ZEBIRI\<br>Martin STOCQ\<br>Khasan AKTAMIROV                                                  |
+| Équipe administration  | **Yann VANDERMEULEN**\<br>Julien WILLEMS\<br>Quentin HENRARD\<br>Clément VIER\<br>Mohamed EL MAZANI\<br>Rayane BEN LHAJ |
+| Équipe Web             | Clément VIER\<br>Rayane BEN LHAJ\<br>Nicolas HOEDENAEKEN                                                                |
+| Équipe monitoring      | **Rayane BEN LHAJ**                                                                                                     |
+> Légende : les noms en gras signifie que l'employé est responsable de l'équipe
+
+### Responsabilité spécifique
+
+**Responsable des rapports** : Nicolas HOEDENAEKEN
+**Responsable ressources informatiques** : Julien WILLEMS
+**Responsable communication inter-groupes** : Liam GÉRARD
+**Responsable timesheet** : Xavier DEVIS
+**Responsable état des lieux** : Quentin HENRARD
+**Responsable photos** : L’ensemble du groupe
 
 ### Organisation
 
