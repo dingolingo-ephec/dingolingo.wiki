@@ -47,9 +47,9 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Coordinateur de Projet | Corentin MERTENS                                                                                                        |
 | Assistant coordinateur | Liam GÉRARD                                                                                                             |
-| Équipe sécurité        | **Arno STÄRKEL** <br> Saad ZEBIRI <br> Martin STOCQ <br> Khasan AKTAMIROV                                                  |
-| Équipe administration  | **Yann VANDERMEULEN** <br> Julien WILLEMS <br> Quentin HENRARD <br> Clément VIER <br> Mohamed EL MAZANI <br> Rayane BEN LHAJ |
-| Équipe Web             | Clément VIER <br> Rayane BEN LHAJ <br> Nicolas HOEDENAEKEN                                                                |
+| Équipe sécurité        | **Arno STÄRKEL**\<br>Saad ZEBIRI\<br>Martin STOCQ\<br>Khasan AKTAMIROV                                                  |
+| Équipe administration  | **Yann VANDERMEULEN**\<br>Julien WILLEMS\<br>Quentin HENRARD\<br>Clément VIER\<br>Mohamed EL MAZANI\<br>Rayane BEN LHAJ |
+| Équipe Web             | Clément VIER\<br>Rayane BEN LHAJ\<br>Nicolas HOEDENAEKEN                                                                |
 | Équipe monitoring      | **Rayane BEN LHAJ**                                                                                                     |
 > Légende : les noms en gras signifie que l'employé est responsable de l'équipe
 
@@ -78,23 +78,28 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 ### [Active Directory](https://www.perdu.com)
 
-### [Services Réseaux et Adressage](https://www.perdu.com)
+### [Schéma réseaux et adressage](https://www.perdu.com)
 
-### [Stockage et Partage de fichiers](https://www.perdu.com)
+### [Web](https://www.perdu.com)
 
 .......
 
-(Section a remplir)
+WIP
 
 ---
 
 ## État d'avancement (Roadmap)
 
+WIP
 
 ## Livrables
 
 
-## L’encadrement 
+
+## Contact et encadrement 
+
+Corentin MERTENS (Coordinateur de Projet) : c.mertens@students.ephec.be\
+Liam GÉRARD (Assistant coordinateur) : l.gerard@students.ephec.be
 
 Ce projet est principalement encadré par :
 
