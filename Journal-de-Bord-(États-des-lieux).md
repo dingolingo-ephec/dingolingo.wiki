@@ -72,3 +72,5 @@ Discussions sur le nombre de pare-feu (1 ou 2), le choix entre instances virtuel
 - Développement du Back-End pour le portail Web.
 - Configuration des flux et des règles de filtrage sur le Firewall.
 - Mise en place d'un VLAN temporaire unique pour faciliter le travail collaboratif initial avant segmentation.
+
+Dernière mise à jour : Lundi 02 Février 2026 par Nicolas HOEDENAEKEN.
