@@ -98,8 +98,8 @@ WIP
 
 ## Contact et encadrement 
 
-Corentin MERTENS (Coordinateur de Projet) : c.mertens@students.ephec.be\
-Liam GÉRARD (Assistant coordinateur) : l.gerard@students.ephec.be
+Liam GÉRARD (Coordinateur de Projet) : l.gerard@students.ephec.be
+Corentin MERTENS (Assistant coordinateur) : c.mertens@students.ephec.be\
 
 Ce projet est principalement encadré par :
 
