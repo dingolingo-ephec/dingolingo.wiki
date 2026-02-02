@@ -19,7 +19,7 @@ WIP
 **Groupe** : D\
 **Local** : L218
 
-Notre entreprises fait partie d'une multinationale. Nous devons être capable de communiquer avec la société [nom] (groupe C).
+Notre entreprises fait partie d'une multinationale. Nous devons être capable de communiquer avec la société [CrossTalk](lien) (groupe C).
 
 >*Note profs : Vous êtes libres de prendre toutes les initiatives que vous jugez pertinentes, et ce sont ces initiatives qui feront la différence.*
 
