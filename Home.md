@@ -52,12 +52,12 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 ### Responsabilité spécifique
 
-**Responsable des rapports** : Nicolas HOEDENAEKEN
-**Responsable ressources informatiques** : Julien WILLEMS
-**Responsable communication inter-groupes** : Liam GÉRARD
-**Responsable timesheet** : Xavier DEVIS
-**Responsable état des lieux** : Quentin HENRARD
-**Responsable photos** : L’ensemble du groupe
+**Responsable des rapports** : Nicolas HOEDENAEKEN\
+**Responsable ressources informatiques** : Julien WILLEMS\
+**Responsable communication inter-groupes** : Liam GÉRARD\
+**Responsable timesheet** : Xavier DEVIS\
+**Responsable état des lieux** : Quentin HENRARD\
+**Responsable photos** : L’ensemble du groupe\
 
 ## Plan de Documentation
 
