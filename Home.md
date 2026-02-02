@@ -61,5 +61,5 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 Ce projet est principalement encadré par :
 
-M. Schalkwijk : l.schalkwijk@ephec.be
+M. Schalkwijk : l.schalkwijk@ephec.be\
 Mme Vroman : mn.vroman@ephec.be
