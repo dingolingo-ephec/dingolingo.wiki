@@ -47,9 +47,9 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Coordinateur de Projet | Corentin MERTENS                                                                                                        |
 | Assistant coordinateur | Liam GÉRARD                                                                                                             |
-| Équipe sécurité        | **Arno STÄRKEL**\Saad ZEBIRI\Martin STOCQ\Khasan AKTAMIROV                                                  |
-| Équipe administration  | **Yann VANDERMEULEN**\Julien WILLEMS\Quentin HENRARD\Clément VIER\Mohamed EL MAZANI\Rayane BEN LHAJ |
-| Équipe Web             | Clément VIER\Rayane BEN LHAJ\Nicolas HOEDENAEKEN                                                                |
+| Équipe sécurité        | **Arno STÄRKEL** <br> Saad ZEBIRI <br> Martin STOCQ <br> Khasan AKTAMIROV                                                  |
+| Équipe administration  | **Yann VANDERMEULEN** <br> Julien WILLEMS <br> Quentin HENRARD <br> Clément VIER <br> Mohamed EL MAZANI <br> Rayane BEN LHAJ |
+| Équipe Web             | Clément VIER <br> Rayane BEN LHAJ <br> Nicolas HOEDENAEKEN                                                                |
 | Équipe monitoring      | **Rayane BEN LHAJ**                                                                                                     |
 > Légende : les noms en gras signifie que l'employé est responsable de l'équipe
 
