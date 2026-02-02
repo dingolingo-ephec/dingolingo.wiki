@@ -16,7 +16,7 @@ WIP
 ---
 ## Notre société
 
-**Groupe** : D
+**Groupe** : D\
 **Local** : L218
 
 Notre entreprises fait partie d'une multinationale. Nous devons être capable de communiquer avec la société [nom] (groupe C).
