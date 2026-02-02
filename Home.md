@@ -44,11 +44,11 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | Coordinateur de Projet | Corentin MERTENS                                                                                                                            |
 | Assistant coordinateur | Liam GÉRARD                                                                                                                                 |
-| Équipe sécurité        | **Arno STÄRKEL** <br><br>Saad ZEBIRI <br><br>Martin STOCQ <br><br>Khasan AKTAMIROV                                                          |
-| Équipe administration  | **Yann VANDERMEULEN** <br><br>Julien WILLEMS <br><br>Quentin HENRARD <br><br>Clément VIER <br><br>Mohamed EL MAZANI <br><br>Rayane BEN LHAJ |
+| Équipe sécurité        | 🫡 Arno STÄRKEL <br><br>Saad ZEBIRI <br><br>Martin STOCQ <br><br>Khasan AKTAMIROV                                                          |
+| Équipe administration  | 🫡 Yann VANDERMEULEN <br><br>Julien WILLEMS <br><br>Quentin HENRARD <br><br>Clément VIER <br><br>Mohamed EL MAZANI <br><br>Rayane BEN LHAJ |
 | Équipe Web             | Clément VIER <br><br>Rayane BEN LHAJ <br><br>Nicolas HOEDENAEKEN                                                                            |
-| Équipe monitoring      | **Rayane BEN LHAJ**                                                                                                                         |
->  : Responsable de l'équipe
+| Équipe monitoring      | 🫡 Rayane BEN LHAJ                                                                                                                         |
+> 🫡 : Responsable de l'équipe
 
 ### Responsabilité spécifique
 
@@ -79,8 +79,8 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 ## Contact et encadrement 
 
-Liam GÉRARD (Coordinateur de Projet) : l.gerard@students.ephec.be
-Corentin MERTENS (Assistant coordinateur) : c.mertens@students.ephec.be\
+Liam GÉRARD (Coordinateur de Projet) : l.gerard@students.ephec.be\
+Corentin MERTENS (Assistant coordinateur) : c.mertens@students.ephec.be
 
 Ce projet est principalement encadré par :
 
