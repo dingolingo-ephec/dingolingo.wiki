@@ -4,6 +4,6 @@ Le présent document a été établi lors de la réunion de lancement de ce **lu
 
 L'objectif de cette charte est de garantir un environnement de travail productif, une communication transparente et une infrastructure réseau de haute qualité.
 
-Charte
+[Charte (pdf)](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/charte.pdf)
 
 Dernière mise à jour : Lundi 02 Février 2026 par Nicolas HOEDENAEKEN.
