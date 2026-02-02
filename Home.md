@@ -39,11 +39,11 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 ### [Sécurité et Pare-feu](https://www.perdu.com)
 
-### [Annuaire et Gestion des Identités (AD)]([https://www.google.com/search?q=./active-directory](https://www.perdu.com))
+### [Active Directory](https://www.perdu.com)
 
-### [Services Réseaux et Adressage]([https://www.google.com/search?q=./reseau](https://www.perdu.com))
+### [Services Réseaux et Adressage](https://www.perdu.com))
 
-### [Stockage et Partage de fichiers]([https://www.google.com/search?q=./stockage](https://www.perdu.com))
+### [Stockage et Partage de fichiers](https://www.perdu.com))
 
 .......
 
