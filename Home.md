@@ -43,14 +43,14 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 | ZEBIRI       | Saâd            |
 ### Rôles
 
-| Rôle                   | Employés                                                                                                                |
-| ---------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Coordinateur de Projet | Corentin MERTENS                                                                                                        |
-| Assistant coordinateur | Liam GÉRARD                                                                                                             |
-| Équipe sécurité        | **Arno STÄRKEL**\<br>Saad ZEBIRI\<br>Martin STOCQ\<br>Khasan AKTAMIROV                                                  |
-| Équipe administration  | **Yann VANDERMEULEN**\<br>Julien WILLEMS\<br>Quentin HENRARD\<br>Clément VIER\<br>Mohamed EL MAZANI\<br>Rayane BEN LHAJ |
-| Équipe Web             | Clément VIER\<br>Rayane BEN LHAJ\<br>Nicolas HOEDENAEKEN                                                                |
-| Équipe monitoring      | **Rayane BEN LHAJ**                                                                                                     |
+| Rôle                   | Employés                                                                                                                                    |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Coordinateur de Projet | Corentin MERTENS                                                                                                                            |
+| Assistant coordinateur | Liam GÉRARD                                                                                                                                 |
+| Équipe sécurité        | **Arno STÄRKEL** <br><br>Saad ZEBIRI <br><br>Martin STOCQ <br><br>Khasan AKTAMIROV                                                          |
+| Équipe administration  | **Yann VANDERMEULEN** <br><br>Julien WILLEMS <br><br>Quentin HENRARD <br><br>Clément VIER <br><br>Mohamed EL MAZANI <br><br>Rayane BEN LHAJ |
+| Équipe Web             | Clément VIER <br><br>Rayane BEN LHAJ <br><br>Nicolas HOEDENAEKEN                                                                            |
+| Équipe monitoring      | **Rayane BEN LHAJ**                                                                                                                         |
 > Légende : les noms en gras signifie que l'employé est responsable de l'équipe
 
 ### Responsabilité spécifique
