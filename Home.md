@@ -61,13 +61,27 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 ## Plan de Documentation
 
-### [Sécurité et Pare-feu](https://www.perdu.com)
+- [Charte d'Équipe](https://github.com/dingolingo-ephec/dingolingo/wiki/Charte-d%27%C3%89quipe)
+- [Journal de Bord (États des lieux)](https://github.com/dingolingo-ephec/dingolingo/wiki/Journal-de-Bord-(%C3%89tats-des-lieux))
+- [TimeSheets & Suivi](https://github.com/dingolingo-ephec/dingolingo/wiki/TimeSheets-&-Suivi)
 
-### [Active Directory](https://www.perdu.com)
+### Infrastructure & Réseau
 
-### [Schéma réseaux et adressage](https://www.perdu.com)
+- [Topologie & Plan d'Adressage](https://github.com/dingolingo-ephec/dingolingo/wiki/Topologie-&-Plan-d%27Adressage)
+- [Configuration Firewall & VPN](https://github.com/dingolingo-ephec/dingolingo/wiki/Configuration-Firewall-&-VPN)
+- [Certificats & Sécurité](https://github.com/dingolingo-ephec/dingolingo/wiki/Certificats-&-S%C3%A9curit%C3%A9)
 
-### [Web](https://www.perdu.com)
+### Services Systèmes
+
+- [LDAP](https://github.com/dingolingo-ephec/dingolingo/wiki/LDAP)
+- [Active Directory](https://github.com/dingolingo-ephec/dingolingo/wiki/Active-Directory)
+- [Serveur Web](https://github.com/dingolingo-ephec/dingolingo/wiki/Serveur-Web)
+- [Reverse Proxy](https://github.com/dingolingo-ephec/dingolingo/wiki/Reverse-Proxy)
+
+### Opérations & Maintenance
+
+- [Monitoring & Alerting](https://github.com/dingolingo-ephec/dingolingo/wiki/Monitoring-&-Alerting)
+- [Logs](https://github.com/dingolingo-ephec/dingolingo/wiki/Logs)
 
 ## État d'avancement (Roadmap)
 
