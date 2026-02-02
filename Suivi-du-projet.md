@@ -23,7 +23,7 @@ De plus, une réunion quotidienne avec le groupe C, dans laquelle les avancées 
 
 ## 2. Règlement interne et comportement attendu : 
 
-** Chaque membre du groupe s'engage à : **
+**Chaque membre du groupe s'engage à :**
 
 * Adopter un comportement professionnel
 * Être à l'écoute des autres et favoriser la coopération
