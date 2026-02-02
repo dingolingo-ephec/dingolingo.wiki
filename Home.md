@@ -41,9 +41,9 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 
 ### [Active Directory](https://www.perdu.com)
 
-### [Services Réseaux et Adressage](https://www.perdu.com))
+### [Services Réseaux et Adressage](https://www.perdu.com)
 
-### [Stockage et Partage de fichiers](https://www.perdu.com))
+### [Stockage et Partage de fichiers](https://www.perdu.com)
 
 .......
 
