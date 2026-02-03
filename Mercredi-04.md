@@ -9,4 +9,6 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - connexions L3.
 - création des différents VLANs.
 - création des interfaces de MGM.
+- fusionner le côté auth/ldap et la partie DB et connecter le tout a l'Active Directory
+- effectuer le frontend
 ```
