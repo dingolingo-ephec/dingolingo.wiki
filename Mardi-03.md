@@ -39,3 +39,20 @@ Plusieurs étapes clés ont pu être complétée durant la matinée.
 - pas de connexion internet sur la LAN
 - pas de connexion internet sur le router (réglé rapidement)
 ```
+
+---
+
+## Résuné de la journé en quelques photos
+
+<table>
+  <tr>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo2.jpg" width="400"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo6.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo7.jpg" width="400"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo8.jpg" width="400"></td>
+  </tr>
+</table>
+
+Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
