@@ -37,7 +37,7 @@ Discussions sur le nombre de pare-feu (1 ou 2), le choix entre instances virtuel
 Revue des schémas d'infrastructure et conseils techniques.
 
 ```
-- **Modifications apportées suite au feedback** :
+- Modifications apportées suite au feedback :
 - Intégration d'une interface de gestion dédiée.
 - Abandon de la solution en cluster pour simplifier l'architecture.
 - Mise en place d'une zone DMZ.
@@ -52,14 +52,14 @@ Les schémas ont été mis à jour immédiatement durant la session pour reflét
 ### Avancement par pôle
 
 ```
-- **Administration Réseau** : Communication établie entre les deux serveurs Proxmox. Déploiement d'OPNsense en cours.
-- **Web** : Développement de l'interface Front-End quasiment achevé.
-- **Sécurité** : Validation finale des schémas de sécurité.
-- **Documentation** : Wiki structuré et mise à jour des rapports en cours.
+- Administration Réseau : Communication établie entre les deux serveurs Proxmox. Déploiement d'OPNsense en cours.
+- Web : Développement de l'interface Front-End quasiment achevé.
+- Sécurité : Validation finale des schémas de sécurité.
+- Documentation : Wiki structuré et mise à jour des rapports en cours.
 ```
 
 ```
-- **Objectifs prioritaires (Prochaines étapes)** :
+- Objectifs prioritaires (Prochaines étapes) :
 - Établissement de la Roadmap détaillée de la semaine.
 - Développement du Back-End pour le portail Web.
 - Configuration des flux et des règles de filtrage sur le Firewall.
@@ -75,16 +75,16 @@ Alignement des infrastructures et définition des objectifs d'interconnexion ave
 ```
 - Présentation de l'avancement du Groupe D (basée sur la réunion de 16h).        
 - Étude comparative avec les choix techniques du Groupe C :
-    - **Monitoring** : Ils ont opté pour la suite LibreNMS couplée à un serveur Syslog.
-    - **Infrastructure** : Leur schéma physique est validé, le schéma logique est en cours de finalisation.
-    - **Sécurité** : Utilisation confirmée de la solution pfSense comme Firewall principal.
+    - Monitoring : Ils ont opté pour la suite LibreNMS couplée à un serveur Syslog.
+    - Infrastructure : Leur schéma physique est validé, le schéma logique est en cours de finalisation.
+    - Sécurité : Utilisation confirmée de la solution pfSense comme Firewall principal.
 ```
 
 ### Objectif commun déterminé
 
 ```
-- Mise en place d'un tunnel **VPN Site-to-Site** pour permettre la communication sécurisée entre les deux infrastructures.
-- **Échéance fixée** : Opérationnalité complète attendue pour le mercredi 04 février.
+- Mise en place d'un tunnel VPN Site-to-Site pour permettre la communication sécurisée entre les deux infrastructures.
+- Échéance fixée : Opérationnalité complète attendue pour le mercredi 04 février.
 ```
 
 Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
