@@ -8,6 +8,8 @@ Nous utilisons **Clockify** pour le tracking en temps réel.
 - **[Lien d'accès]()**
 - **Responsable du suivi :** Xavier DEVIS
 
+![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/img1.png)
+
 ## Directives de Saisie
 
 Pour assurer la cohérence des rapports, chaque membre doit respecter les conventions suivantes lors de la saisie de ses activités :
@@ -15,7 +17,7 @@ Pour assurer la cohérence des rapports, chaque membre doit respecter les conven
 1. **Projet :** Assigner chaque entrée au projet global.
 2. **Tags (Équipes) :** Utiliser les tags correspondant à votre groupe de travail :
 
-
+![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/img2.png)
 
 3. **Description :** Au lieu de "Travail réseau", préférez "Config VPN Inter-site avec Groupe C".    
 4. **Fréquence :** Saisie obligatoire à la fin de chaque session de travail (matin/après-midi).
