@@ -1,8 +1,6 @@
-# Topologie et plan d'adressage : 
+## Topologie logique
 
-## Topologie logique : 
-
-<img width="1011" height="911" alt="dingolingo_schema-logique" src="https://github.com/user-attachments/assets/b6096c63-0243-4bd8-ac41-ed7cc1423d2b" />
+<img alt="dingolingo_schema-logique" src="https://github.com/user-attachments/assets/b6096c63-0243-4bd8-ac41-ed7cc1423d2b" />
 
 ### VLAN et plans d’adressage
 
@@ -20,7 +18,7 @@
 | MONIT 60 | Monitoring      | 10.0.60.0/24   |
 | EMP 20   | Clients employés | 10.0.20.0/24  |
 | IT 10    | Postes IT       | 10.0.10.0/24   |
-#
+
 ### Adresses statiques 
 
 | Réseau / VLAN   | Adresse IP       | Équipement / Rôle               |
@@ -42,6 +40,6 @@
 | DM
 
 
-## Topologie physique : 
+## Topologie physique
 
-<img width="1671" height="1041" alt="dingolingo_schema-physique" src="https://github.com/user-attachments/assets/758c92de-6854-413e-bd9a-96103fd8da35" />
+<img alt="dingolingo_schema-physique" src="https://github.com/user-attachments/assets/758c92de-6854-413e-bd9a-96103fd8da35" />
