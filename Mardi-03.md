@@ -2,7 +2,7 @@
 
 Mise au point de l'avancement du travail, établissement des objectifs journaliers et répartition des tâches.
 
-### Objectifs journaliers
+### Objectifs journaliers : 
 
 ```
 - Choix du logo
