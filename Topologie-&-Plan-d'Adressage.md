@@ -44,4 +44,4 @@
 
 ## Topologie physique : 
 
-<img width="1421" height="1021" alt="dingolingo_schema-physique" src="https://github.com/user-attachments/assets/28454242-449b-46e7-be77-86be2376a842" />
+<img width="1671" height="1041" alt="dingolingo_schema-physique" src="https://github.com/user-attachments/assets/758c92de-6854-413e-bd9a-96103fd8da35" />
