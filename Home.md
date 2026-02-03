@@ -107,4 +107,4 @@ Ce projet est principalement encadré par :
 M. Schalkwijk : l.schalkwijk@ephec.be\
 Mme Vroman : mn.vroman@ephec.be
 
-Dernière mise à jour : Lundi 02 Février 2026 par Nicolas HOEDENAEKEN.
+Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
