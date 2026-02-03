@@ -88,3 +88,18 @@ Alignement des infrastructures et définition des objectifs d'interconnexion ave
 ```
 
 Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
+
+---
+
+## Résuné de la journé en quelques photos
+
+<table>
+  <tr>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo1.jpg" width="200"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo3.jpg" width="200"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo4.jpg" width="200"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo5.jpg" width="200"></td>
+  </tr>
+</table>
