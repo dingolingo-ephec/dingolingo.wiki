@@ -10,8 +10,6 @@ Définition de la structure de l'entreprise et répartition des responsabilités
 - Établissement des horaires de travail et des méthodes de communication.
 ```
 
----
-
 ## **14h30 | État des lieux technique et infrastructure**
 
 Analyse de l'existant physique et débats sur l'architecture.
@@ -34,8 +32,6 @@ Analyse de l'existant physique et débats sur l'architecture.
 
 Discussions sur le nombre de pare-feu (1 ou 2), le choix entre instances virtuelles ou physiques, et l'ajout éventuel de serveurs supplémentaires.
 
----
-
 ## **15h30 | Réunion de suivi avec M. Schalkwijk**
 
 Revue des schémas d'infrastructure et conseils techniques.
@@ -50,8 +46,6 @@ Revue des schémas d'infrastructure et conseils techniques.
 ```
 
 Les schémas ont été mis à jour immédiatement durant la session pour refléter ces changements.
-
----
 
 ## **16h17 | Bilan de fin de journée**
 
@@ -71,8 +65,6 @@ Les schémas ont été mis à jour immédiatement durant la session pour reflét
 - Configuration des flux et des règles de filtrage sur le Firewall.
 - Mise en place d'un VLAN temporaire unique pour faciliter le travail collaboratif initial avant segmentation.
 ```
-
----
 
 ## **17h00 | Réunion inter-groupes (Collaboration avec le Groupe C)**
 
