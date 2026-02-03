@@ -80,5 +80,7 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 
 Les deux groupes sont très similaires au niveau de l'avancement. Cependant, la ou notre groupe (groupe D) a du retard par rapport au groupe C (VPN, config physique, backend), nous sommes par contre plus avancé au niveau de l'Active Directory, de la création des VMs et des hyperviseurs ainsi qu'au niveau du monitoring.
 Nous collaborons afin de pallier à nos retards respectifs et l'objectif d'installer un VPN joignant les deux sites (IPsec) pour mercredi après-midi est toujours de mise. 
+
+
 Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
 
