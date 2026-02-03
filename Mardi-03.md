@@ -42,7 +42,7 @@ Plusieurs étapes clés ont pu être complétée durant la matinée.
 
 ## Team building - Pizza party
 
-Ce mardi, nous avons mangé tous ensemble des pizzas afin de consolider notre groupe et veiller a une bonne ambiance.\
+Ce mardi, afin de consolider les relations et l'entente au sein de l'équipe, nous avons décidé d'organiser un déjeuner commun et avons dégusté un repas convivial.\
 Voir photos ci-dessous
 
 ---
