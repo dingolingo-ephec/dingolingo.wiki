@@ -40,6 +40,11 @@ Plusieurs étapes clés ont pu être complétée durant la matinée.
 - pas de connexion internet sur le router (réglé rapidement)
 ```
 
+## Team building - Pizza party
+
+Ce mardi, nous avons mangé tous ensemble des pizzas afin de consolider notre groupe et veiller a une bonne ambiance.\
+Voir photos ci-dessous
+
 ---
 
 ## Résuné de la journé en quelques photos
