@@ -1,5 +1,5 @@
 - [X] Acceuil
-- [ ] Charte d'Équipe
+- [X] Charte d'Équipe
 - [ ] TimeSheets & Suivi
 
 ---
