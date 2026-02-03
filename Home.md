@@ -8,7 +8,7 @@ L’entreprise propose un portail en ligne qui inclut une liste des formateurs e
 
 Notre mission est de fournir une infrastructure **haute disponibilité** et **sécurisée** pour notre portail de formation en ligne.
 - **Conception :** Architecture réseau robuste et évolutive (Scaling).
-- *Accessibilité :** Publication sécurisée des services (Web).
+- **Accessibilité :** Publication sécurisée des services (Web).
 - **Sécurité :** Mise en œuvre de Firewalls, VPN inter-sites avec le Groupe C, et gestion rigoureuse des accès (RGPD).
 
 ## Notre société
