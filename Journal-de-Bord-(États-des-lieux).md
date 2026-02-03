@@ -73,4 +73,25 @@ Discussions sur le nombre de pare-feu (1 ou 2), le choix entre instances virtuel
 - Configuration des flux et des règles de filtrage sur le Firewall.
 - Mise en place d'un VLAN temporaire unique pour faciliter le travail collaboratif initial avant segmentation.
 
-Dernière mise à jour : Lundi 02 Février 2026 par Nicolas HOEDENAEKEN.
+---
+
+### **17h00 | Réunion inter-groupes (Collaboration avec le Groupe C)**
+
+#### Objet
+
+Alignement des infrastructures et définition des objectifs d'interconnexion avec la société **CrossTalk** (groupe C).
+
+#### Synthèse des échanges
+
+    - Présentation de l'avancement du Groupe D (basée sur la réunion de 16h).        
+    - Étude comparative avec les choix techniques du Groupe C :
+        - **Monitoring** : Ils ont opté pour la suite LibreNMS couplée à un serveur Syslog.
+        - **Infrastructure** : Leur schéma physique est validé, le schéma logique est en cours de finalisation.
+        - **Sécurité** : Utilisation confirmée de la solution pfSense comme Firewall principal.
+
+#### Objectif commun déterminé
+
+    - Mise en place d'un tunnel **VPN Site-to-Site** pour permettre la communication sécurisée entre les deux infrastructures.
+    - **Échéance fixée** : Opérationnalité complète attendue pour le mercredi 04 février.
+
+Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
