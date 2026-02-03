@@ -1,4 +1,4 @@
-- [ ] Acceuil
+- [X] Acceuil
 - [ ] Charte d'Équipe
 - [ ] TimeSheets & Suivi
 
