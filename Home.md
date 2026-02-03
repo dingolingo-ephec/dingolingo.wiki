@@ -57,7 +57,7 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 **Responsable communication inter-groupes** : Liam GÉRARD\
 **Responsable timesheet** : Xavier DEVIS\
 **Responsable état des lieux** : Quentin HENRARD\
-**Responsable photos** : L’ensemble du groupe\
+**Responsable photos** : L’ensemble du groupe
 
 ## Plan de Documentation
 
