@@ -67,14 +67,15 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 
 ## Objectifs accomplis : 
 
-* création d'une DB fonctionnelle.
-* création de l'Active Directory et préparation de LDAP.
-* installation d'un système de monitoring (Zabbix), fonctionnel.
-* installation des règles firewall.
-* installation VPN(OpenVPN)
-* configuration initiale du switch L3
-* création de multiples VMs
-
+```
+- création d'une DB fonctionnelle.
+- création de l'Active Directory et préparation de LDAP.
+- installation d'un système de monitoring (Zabbix), fonctionnel.
+- installation des règles firewall.
+- installation VPN(OpenVPN)
+- configuration initiale du switch L3
+- création de multiples VMs
+```
 
 ## Collaboration (groupe C) : 
 
