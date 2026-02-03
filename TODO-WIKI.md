@@ -4,7 +4,7 @@
 
 ---
 
-- [ ] Lundi 02
+- [X] Lundi 02
 - [ ] Mardi 03
 - [ ] Mercredi 04
 - [ ] Jeudi 05
