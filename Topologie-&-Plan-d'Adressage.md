@@ -8,18 +8,18 @@
 
 #### Tableau des VLAN
 
-| VLAN | Nom / Usage        | Réseau         | Passerelle prévue |
-|------|--------------------|----------------|-------------------|
-| WAN  | Lien Internet      | 193.190.65.80/28 | 193.190.65.81 (gateway opérateur) |
-| FW   | Transit FW–L3      | 192.168.0.0/30 | 192.168.0.1 ou .2 (routeur/pfSense) |
-| LAN  | Transit L3–FW      | 192.168.2.0/30 | 192.168.2.1 ou .2 (L3/pfSense) |
-| ADMIN 100 | Réseau admin / Jump | 10.0.100.0/24 | 10.0.100.254 |
-| MGM 90   | Management      | 10.0.90.0/24   | 10.0.90.254 |
-| DMZ 80   | DMZ Web / Proxy | 10.0.80.0/24   | 10.0.80.254 |
-| AD 70    | Active Directory | 10.0.70.0/24  | 10.0.70.254 |
-| MONIT 60 | Monitoring      | 10.0.60.0/24   | 10.0.60.254 |
-| EMP 20   | Clients employés | 10.0.20.0/24  | 10.0.20.254 |
-| IT 10    | Postes IT       | 10.0.10.0/24   | 10.0.10.254 |
+| VLAN | Rôle        | Réseau         | 
+|------|--------------------|----------------|
+| WAN  | Lien Internet      | 193.190.65.80/28 |
+| FW   | Transit FW–L3      | 192.168.0.0/30 |
+| LAN  | Transit L3–FW      | 192.168.2.0/30 |
+| ADMIN 100 | Réseau admin / Jump | 10.0.100.0/24 |
+| MGM 90   | Management      | 10.0.90.0/24   |
+| DMZ 80   | DMZ Web / Proxy | 10.0.80.0/24   |
+| AD 70    | Active Directory | 10.0.70.0/24  |
+| MONIT 60 | Monitoring      | 10.0.60.0/24   |
+| EMP 20   | Clients employés | 10.0.20.0/24  |
+| IT 10    | Postes IT       | 10.0.10.0/24   |
 #
 ### Adresses statiques 
 
