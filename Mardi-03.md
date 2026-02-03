@@ -28,7 +28,6 @@ Plusieurs étapes clés ont pu être complétée durant la matinée.
 - connexion SSH sur le router.
 - plan des flux et règles firewall bien avancé.
 - installation de Proxmox complétée.
-- mise en place de la DB.
 - création de containers Docker.
 - installation de PFSense.
 ```
@@ -36,6 +35,7 @@ Plusieurs étapes clés ont pu être complétée durant la matinée.
 ### Problèmes rencontrés : 
 
 ```
+- problème avec le nom de domaine (non validé par OVH)
 - pas de connexion internet sur la LAN
 - pas de connexion internet sur le router (réglé rapidement)
 ```
@@ -60,4 +60,25 @@ Voir photos ci-dessous
   </tr>
 </table>
 
+
+# **16h30 | Réunion du soir: Résumé de la journée**
+
+Cette réunion avait pour but d'établir un état de l'avancement du projet et de définir les futurs objectifs.
+
+## Objectifs accomplis : 
+
+* création d'une DB fonctionnelle.
+* création de l'Active Directory et préparation de LDAP.
+* installation d'un système de monitoring (Zabbix), fonctionnel.
+* installation des règles firewall.
+* installation VPN(OpenVPN)
+* configuration initiale du switch L3
+* création de multiples VMs
+
+
+## Collaboration (groupe C) : 
+
+Les deux groupes sont très similaires au niveau de l'avancement. Cependant, la ou notre groupe (groupe D) a du retard par rapport au groupe C (VPN, config physique, backend), nous sommes par contre plus avancé au niveau de l'Active Directory, de la création des VMs et des hyperviseurs ainsi qu'au niveau du monitoring.
+Nous collaborons afin de pallier à nos retards respectifs et l'objectif d'installer un VPN joignant les deux sites (IPsec) pour mercredi après-midi est toujours de mise. 
 Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
+
