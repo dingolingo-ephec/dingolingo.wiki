@@ -3,7 +3,9 @@
 
 Action | Proto | Source | Destination | Port | Description
 -- | -- | -- | -- | -- | --
-Pass | TCP | Any | WAN_VIP | 80, 443 | NAT vers HOST_RP (Reverse Proxy)
+Block | Any |RFC1918 | Any | Any | Any | AntiSpoofing(Bloquer les IP privées)
+Pass | TCP | Any | HOST_RP | 443 | NAT vers HOST_RP (Reverse Proxy)
+Pass | UDP | PfSense | NTP_Serv | 123 | Synchro Horloge Officielle
 Block | Any | Any | Any | Any | Règle par défaut
 
 ### 2. Interfaces : IT (VLAN 10) & EMP (VLAN 20)
@@ -11,30 +13,38 @@ Block | Any | Any | Any | Any | Règle par défaut
 Action | Proto | Source | Destination | Port | Description
 -- | -- | -- | -- | -- | --
 Pass | TCP/UDP | NET_IT, NET_EMP | HOST_DC | Ports_AD | Authentification Active Directory (RWDC)
-Pass | UDP | NET_IT, NET_EMP | HOST_DC | 123 | NTP (Heure)
-Pass | TCP | NET_IT, NET_EMP | HOST_LOKI | 3100 | Envoi des logs vers Loki
-Block | Any | NET_IT, NET_EMP | RFC1918 | Any | ISOLATION : Bloque accès MGM, ADMIN, DMZ, etc.
-Pass | Any | NET_IT, NET_EMP | Any | Any | Accès Internet
+Pass | UDP | NET_IT, NET_EMP | PfSense | 123 | NTP (Heure)
+Pass | TCP | NET_IT | HOST_LOKI | 443 | Envoi des logs vers Loki
+Pass | TCP | NET_IT | HOST_ZABBIX | 443 | Monitoring Zabbix
+Pass | Any | NET_EMP | ! RFC1918 | Any | Accès Internet (Tout sauf réseaux privés)
+Pass | Any | NET_IT | NET_MGM, NET_ADMIN, NET_DMZ | Any | Accès de IT aux ressources sensibles
+Block | Any | NET_IT,NET_EMP| Any | Any | Bloque l'accès par défaut
+
+Pourquoi cette syntaxe ?
+
+    Destination : Vous sélectionnez votre alias RFC1918 (qui contient 10.0.0.0/8, 192.168.0.0/16, 172.16.0.0/12).
+
+    Invert Match (!): Vous cochez la case "Invert" (ou "Not") dans le champ destination.
+
+    Logique : Le pare-feu comprend : "Si la destination n'est pas un de mes réseaux privés internes, alors c'est forcément Internet. J'autorise."
 
 ### 3. Interface : DMZ (VLAN 80)
 
 Action | Proto | Source | Destination | Port | Description
 -- | -- | -- | -- | -- | --
-Pass | TCP | HOST_RP | HOST_WEB | 80 | Le Reverse Proxy parle au Web Serveur
+Pass | TCP | HOST_RP | HOST_WEB | 443 | Le Reverse Proxy parle au Web Serveur
 Pass | TCP | HOST_WEB | HOST_DB | 3306/5432 | Le Web Server parle à la Base de Données*
-Pass | TCP/UDP | HOST_RODC | HOST_DC | Ports_AD | Le RODC parle aux DC principaux (Auth Forwarding)
 Pass | TCP/UDP | HOST_WEB | HOST_RODC | Ports_AD | Le Web Server s'authentifie sur le RODC local
-Pass | TCP | NET_DMZ | HOST_LOKI | 3100 | Logs DMZ vers Loki
-Block | Any | NET_DMZ | RFC1918 | Any | ISOLATION STRICTE
-Pass | TCP | NET_DMZ | Any | 80, 443 | Mises à jour Système (Internet)
+Pass | TCP | NET_DMZ | HOST_LOKI | 443 | Logs DMZ vers Loki
+Pass | TCP | NET_DMZ | HOST_ZABBIX | 443 | Monitoring Zabbix
+Block | Any | NET_DMZ| Any | Any | Bloque l'accès par défaut
 
 ### 4. Interface : MONIT (VLAN 60)
 
 Action | Proto | Source | Destination | Port | Description
 -- | -- | -- | -- | -- | --
-Pass | TCP | HOST_ZABBIX | RFC1918 | 10050 | Zabbix poll vers tous les agents
-Pass | UDP | HOST_ZABBIX | RFC1918 | 161 | SNMP vers infrastructure
-Pass | TCP | HOST_ZABBIX | Any | 25/587 | Envoi d'alertes mail
+Pass | TCP | HOST_ZABBIX | NET_MGM | 10050 | Zabbix poll vers tous les agents
+Pass | UDP | HOST_ZABBIX | NET_MGM | 161 | SNMP vers infrastructure
 
 ### 5. Interface : AD (VLAN 70)
 
@@ -42,8 +52,7 @@ Action | Proto | Source | Destination | Port | Description
 -- | -- | -- | -- | -- | --
 Pass | TCP/UDP | HOST_DC | HOST_RODC | Ports_AD | Réplication AD vers le RODC (DMZ)
 Pass | TCP | HOST_DC | HOST_LOKI | 3100 | Logs vers Loki
-Pass | TCP/UDP | HOST_DC | Any | 53, 123 | DNS Forwarders et NTP vers Internet
-Block | Any | NET_AD | RFC1918 | Any | Isolation
+Pass | UDP | HOST_DC | PfSense | 123 | Récupération NTP
 
 ### 6. Interface : ADMIN (VLAN 100)
 
