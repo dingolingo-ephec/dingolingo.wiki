@@ -37,7 +37,15 @@
 | ADMIN 100       | 10.0.100.11      | jump-ephecd-01                  |
 | DMZ 80          | 10.0.80.254      | swl3-ephecd-01 (gateway VLAN 80) |
 | DMZ 80          | 10.0.80.81       | rp-traefic-ephecd-01            |
-| DM
+| DMZ 80          | 10.0.80.254      | swl3-ephecd-01 (gateway VLAN 80) |
+| AD 70           | 10.0.70.254      | swl3-ephecd-01 (gateway VLAN 70) |
+| AD 70           | 10.0.70.71       | dc-ephecd-01                    |
+| AD 70           | 10.0.70.72       | dc-ephecd-02                    |
+| MONIT 60        | 10.0.60.254      | swl3-ephecd-01 (gateway VLAN 60) |
+| MONIT 60        | 10.0.60.61       | monit-zabbix-ephecd-01          |
+| MONIT 60        | 10.0.60.62       | monit-loki-ephecd-01            |
+| EMP 20          | 10.0.20.254      | swl3-ephecd-01 (gateway VLAN 20) |
+| IT 10           | 10.0.10.254      | swl3-ephecd-01 (gateway VLAN 10) |
 
 
 ## Topologie physique
