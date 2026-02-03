@@ -24,8 +24,7 @@ Pour assurer la cohérence des rapports, chaque membre doit respecter les conven
 
 ## Suivi Individuel
 
-_Données extraites de Clockify pour la période en cours._
-a completer
+a completer a la fin
 
 |**Membre**|**Rôle**|**Heures Cumulées**|**Tâches Principales**|
 |---|---|---|---|
@@ -35,3 +34,13 @@ a completer
 |**Yann V.**|Resp. Admin|0h|Infrastructure, LDAP|
 |**Clément V.**|Équipe Web|0h|Reverse Proxy, Serveur Web|
 |_(...)_|_(...)_|_(...)_|_(...)_|
+...
+...
+
+## Temps de travail total de l'équipe
+
+### Mardi 15H
+
+![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png)
+
+### Mercredi 15GH
