@@ -4,6 +4,12 @@ Dans le cadre du cours **Réseaux d'entreprise**, nous sommes une équipe d'admi
 
 L’entreprise propose un portail en ligne qui inclut une liste des formateurs et des formations, organisées par thèmes, ainsi qu’une solution professionnelle pour le suivi des formations en ligne.
 
+C'est une plateforme spécialisée dans les formations pour les langues.
+
+Nous avons choisis ***Dingo Lingo*** comme nom.
+
+![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/logo.png)
+
 ## Objectifs
 
 Notre mission est de fournir une infrastructure **haute disponibilité** et **sécurisée** pour notre portail de formation en ligne.
