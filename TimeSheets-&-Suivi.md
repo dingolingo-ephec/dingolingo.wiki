@@ -44,3 +44,7 @@ a completer a la fin
 ![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png)
 
 ### Mercredi 15GH
+
+
+
+Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
