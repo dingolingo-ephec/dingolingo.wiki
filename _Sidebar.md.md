@@ -6,11 +6,11 @@
 
 ### Journal de Bord (Réunions)
 
-- [Lundi 02]
-- [Mardi 03]
-- [Mercredi 04]
-- [Jeudi 05]
-- [Vendredi 06]
+- [[Lundi 02]]
+- [[Mardi 03]]
+- [[Mercredi 04]]
+- [[Jeudi 05]]
+- [[Vendredi 06]]
 
 ### Infrastructure & Réseau
 - [[Topologie & Plan d'Adressage]]
