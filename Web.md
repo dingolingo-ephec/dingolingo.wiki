@@ -41,8 +41,8 @@ L'accès à la plateforme est protégé et lié à l'infrastructure réseau de l
 
 ```
 web_service/
-├── .env.example          ← Template (à commit)
-├── .env.local            ← Secrets (NE PAS COMMIT)
+├── .env.example          ← Template
+├── .env.local            ← Secrets
 ├── .gitignore            ← Protège les secrets
 ├── docker-compose.yml    ← Production avec Traefik
 ├── docker-compose.dev.yml← Développement local
@@ -52,13 +52,13 @@ web_service/
 │   ├── schema.prisma
 │   └── seed.ts
 ├── public/
-│   └── logo.png          ← Ton logo
+│   └── logo.png
 ├── scripts/              ← Scripts bash utiles
 ├── src/
 │   ├── app/
 │   │   ├── api/          ← APIs protégées
-│   │   ├── admin/        ← Protégé (role_id=2)
-│   │   ├── lessons/      ← Protégé (session)
+│   │   ├── admin/        ← Protégé
+│   │   ├── lessons/      ← Protégé
 │   │   ├── login/        ← Public
 │   │   └── ...
 │   ├── components/
