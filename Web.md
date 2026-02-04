@@ -37,4 +37,35 @@ L'accès à la plateforme est protégé et lié à l'infrastructure réseau de l
 * **Système de Mock :** Intégration d'un mode simulation permettant de tester le flux d'authentification sans serveur AD physique.
 * **Audit :** Script `search_logs.sh` permettant de tracer les tentatives de connexion par IP et machine.
 
+## 4. Architecture du projet : 
+
+web_service/
+├── .env.example          ← Template (à commit)
+├── .env.local            ← Secrets (NE PAS COMMIT)
+├── .gitignore            ← Protège les secrets
+├── docker-compose.yml    ← Production avec Traefik
+├── docker-compose.dev.yml← Développement local
+├── Dockerfile
+├── package.json
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.ts
+├── public/
+│   └── logo.png          ← Ton logo
+├── scripts/              ← Scripts bash utiles
+├── src/
+│   ├── app/
+│   │   ├── api/          ← APIs protégées
+│   │   ├── admin/        ← Protégé (role_id=2)
+│   │   ├── lessons/      ← Protégé (session)
+│   │   ├── login/        ← Public
+│   │   └── ...
+│   ├── components/
+│   ├── lib/
+│   │   ├── ldap.ts       ← Connexion AD
+│   │   ├── prisma.ts
+│   │   └── session.ts
+│   └── middleware.ts     ← Security headers
+└── README.md
+
 Dernière mise à jour : Mercredi 04 Février 2026 par Nicolas HOEDENAEKEN.
