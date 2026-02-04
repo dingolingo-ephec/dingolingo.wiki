@@ -34,9 +34,8 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 ### Problèmes rencontrés : 
 
 ```
-- 
-- 
-- 
+- Pas de connexion internet depuis le L3
+- Pas de connexion internet depuis le firewall
 ```
 
 ## **[heure] | Réunion du soir: Résumé de la journée**
