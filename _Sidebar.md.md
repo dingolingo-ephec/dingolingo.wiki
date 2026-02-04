@@ -21,7 +21,7 @@
 ### Services Systèmes
 - [[LDAP]]
 - [[Active Directory]]
-- [[Serveur Web]]
+- [[Web]]
 - [[Reverse Proxy]]
 
 ### Opérations & Maintenance
