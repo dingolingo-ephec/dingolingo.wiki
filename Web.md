@@ -16,6 +16,8 @@ Nous utilisons une stack moderne pour garantir performance et flexibilité.
 
 L'environnement est entièrement conteneurisé pour assurer la parité entre le développement et la production sur le serveur final.
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Docker_Logo.png" width="500">
+
 1. **Conteneur Web (`nextjs_app`) :** Expose le service sur le port 3000, gère le rendu serveur (SSR) et les Server Actions.
 2. **Conteneur DB (`postgres_db`) :** Base de données relationnelle persistante via un volume Docker.
 3. **Gestion des Secrets :** Utilisation de fichiers `.env.local` exclus du tracking Git pour protéger les identifiants de la base de données et du LDAP.
