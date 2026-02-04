@@ -6,7 +6,7 @@ Nous avons opté pour **Grafana Loki** comme solution de centralisation des logs
 
 Cette solution repose sur trois composants complémentaires déployés de manière distribuée :
 
-- **Loki** sera installé sur une **VM dédiée** fonctionnant en conteneurs Docker. Loki constitue le moteur de stockage et d'indexation des logs, capable de gérer efficacement des volumes importants de données textuelles grâce à son indexation par labels.
+- **Loki** sera installé sur une **VM dédiée** (`monit-loki-ephecd-01`, VLAN 60 - 10.0.60.62) fonctionnant en conteneurs Docker. Loki constitue le moteur de stockage et d'indexation des logs, capable de gérer efficacement des volumes importants de données textuelles grâce à son indexation par labels.
 
 - **Grafana** sera hébergé sur la même VM Loki, offrant une interface web intuitive pour la consultation, la recherche et la visualisation des logs. Grafana permettra de créer des dashboards personnalisés, d'effectuer des recherches avancées via le langage LogQL et de configurer des alertes basées sur des patterns spécifiques.
 
