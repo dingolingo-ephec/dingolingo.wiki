@@ -39,6 +39,7 @@ L'accès à la plateforme est protégé et lié à l'infrastructure réseau de l
 
 ## 4. Architecture du projet : 
 
+```
 web_service/
 ├── .env.example          ← Template (à commit)
 ├── .env.local            ← Secrets (NE PAS COMMIT)
@@ -67,5 +68,6 @@ web_service/
 │   │   └── session.ts
 │   └── middleware.ts     ← Security headers
 └── README.md
+```
 
 Dernière mise à jour : Mercredi 04 Février 2026 par Nicolas HOEDENAEKEN.
