@@ -65,37 +65,33 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 **Responsable état des lieux** : Quentin HENRARD\
 **Responsable photos** : L’ensemble du groupe
 
-## Plan de Documentation
+### Entreprise (Groupe D)
+- [Acceuil](https://github.com/dingolingo-ephec/dingolingo/wiki)
+- [[Charte d'Équipe]]
+- [[TimeSheets & Suivi]]
 
-- [Charte d'Équipe](https://github.com/dingolingo-ephec/dingolingo/wiki/Charte-d%27%C3%89quipe)
-- [Journal de Bord (États des lieux)](https://github.com/dingolingo-ephec/dingolingo/wiki/Journal-de-Bord-(%C3%89tats-des-lieux))
-- [TimeSheets & Suivi](https://github.com/dingolingo-ephec/dingolingo/wiki/TimeSheets-&-Suivi)
+### Journal de Bord (Réunions)
+
+- [[Lundi 02]]
+- [[Mardi 03]]
+- [[Mercredi 04]]
+- [[Jeudi 05]]
+- [[Vendredi 06]]
 
 ### Infrastructure & Réseau
-
-- [Topologie & Plan d'Adressage](https://github.com/dingolingo-ephec/dingolingo/wiki/Topologie-&-Plan-d%27Adressage)
-- [Configuration Firewall & VPN](https://github.com/dingolingo-ephec/dingolingo/wiki/Configuration-Firewall-&-VPN)
-- [Certificats & Sécurité](https://github.com/dingolingo-ephec/dingolingo/wiki/Certificats-&-S%C3%A9curit%C3%A9)
+- [[Topologie & Plan d'Adressage]]
+- [[Configuration Firewall & VPN]]
+- [[Certificats & Sécurité]]
 
 ### Services Systèmes
-
-- [LDAP](https://github.com/dingolingo-ephec/dingolingo/wiki/LDAP)
-- [Active Directory](https://github.com/dingolingo-ephec/dingolingo/wiki/Active-Directory)
-- [Serveur Web](https://github.com/dingolingo-ephec/dingolingo/wiki/Serveur-Web)
-- [Reverse Proxy](https://github.com/dingolingo-ephec/dingolingo/wiki/Reverse-Proxy)
+- [[LDAP]]
+- [[Active Directory]]
+- [[Web]]
+- [[Reverse Proxy]]
 
 ### Opérations & Maintenance
-
-- [Monitoring & Alerting](https://github.com/dingolingo-ephec/dingolingo/wiki/Monitoring-&-Alerting)
-- [Logs](https://github.com/dingolingo-ephec/dingolingo/wiki/Logs)
-
-## État d'avancement (Roadmap)
-
-- [ ] **Lundi :** 
-- [ ] **Mardi :** 
-- [ ] **Mercredi :** 
-- [ ] **Jeudi :** 
-- [ ] **Vendredi :** Finalisation des rapports (11h) et Défense orale (13h)
+- [[Monitoring & Alerting]]
+- [[Logs]]
 
 ## Contact et encadrement 
 
