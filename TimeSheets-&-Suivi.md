@@ -17,7 +17,7 @@ Pour assurer la cohérence des rapports, chaque membre doit respecter les conven
 1. **Projet :** Assigner chaque entrée au projet global.
 2. **Tags (Équipes) :** Utiliser les tags correspondant à votre groupe de travail :
 
-![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/img2.png)
+<img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/img2.png" width="200">
 
 3. **Description :** Au lieu de "Travail réseau", préférez "Config VPN Inter-site avec Groupe C".    
 4. **Fréquence :** Saisie obligatoire à la fin de chaque session de travail (matin/après-midi).
@@ -41,10 +41,14 @@ a completer a la fin
 
 ### Mardi 15H
 
-![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png)
+<img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png" width="200">
 
-### Mercredi 15GH
+### Mercredi 15H
 
+<img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure2.png" width="200">
 
+### Jeudi 15H
 
-Dernière mise à jour : Lundi 03 Février 2026 par Nicolas HOEDENAEKEN.
+<img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png" width="200">
+
+Dernière mise à jour : mercredi 04 Février 2026 par Nicolas HOEDENAEKEN.
