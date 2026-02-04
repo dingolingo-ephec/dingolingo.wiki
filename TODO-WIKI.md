@@ -13,8 +13,7 @@
 ---
 
 - [X] Topologie & Plan d'Adressage
-- [ ] Configuration Firewall & VPN
-- [ ] Certificats & Sécurité
+- [X] Configuration Firewall & VPN
 
 ---
 
