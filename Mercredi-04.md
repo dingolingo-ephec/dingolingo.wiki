@@ -44,9 +44,26 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 - Création de routes PFSense pour le Vlan 90 (correction du problème de connexion internet)
 ```
 
+### Prochains objectifs : 
+
+```
+- Configurer le second firewall
+- Installer et configurer les systèmes de monitoring
+- Configurer l'Active Directory
+- Installer les sécurités sur les différents appareils
+- Procéder à une vérification complète et minutieuse de l'ensemble du réseau
+- Terminer et déployer le site web 
+```
+
 ### Collaboration (groupe C)
 
-...
+```
+Après discussion avec le second groupe, nous nous sommes rendu compte que plusieurs facteurs retarderaient fortement, 
+si ce n'est empêcheraient complètement l'installation du tunnel VPN.
+
+* Du coté du groupe C, un retard considérable et de nombreux problèmes techniques liés à une erreur d'adressage.
+* Du coté du groupe D, une difficulté jugée trop importante que pour se permettre d'assigner un ou plusieurs membres sur l'installation du VPN.
+```
 
 ---
 
