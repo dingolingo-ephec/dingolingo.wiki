@@ -21,15 +21,6 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - Quid du VPN inter-groupe
 ```
 
-## Etat de l'avancement [heure]
-
-[description]
-
-```
-- 
-- 
-- 
-```
 
 ### Problèmes rencontrés : 
 
@@ -38,16 +29,19 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - Pas de connexion internet depuis le firewall
 ```
 
-## **[heure] | Réunion du soir: Résumé de la journée**
+## ** 16h00 | Réunion du soir: Résumé de la journée**
 
 Cette réunion avait pour but d'établir un état de l'avancement du projet et de définir les futurs objectifs.
 
 ### Objectifs accomplis
 
 ```
-- 
-- 
-- 
+- Connecter le switch L3 à internet
+- Finaliser le premier firewall
+- Création des interfaces Management
+- Avancer dans le frontend
+- Fusionner Authentification/LDAP à la DB
+- Création de routes PFSense pour le Vlan 90 (correction du problème de connexion internet)
 ```
 
 ### Collaboration (groupe C)
