@@ -12,3 +12,62 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - fusionner le côté auth/ldap et la partie DB et connecter le tout a l'Active Directory
 - effectuer le frontend
 ```
+
+**Questions** : 
+
+```
+- 
+- 
+```
+
+## Etat de l'avancement [heure]
+
+[description]
+
+```
+- 
+- 
+- 
+```
+
+### Problèmes rencontrés : 
+
+```
+- 
+- 
+- 
+```
+
+## **[heure] | Réunion du soir: Résumé de la journée**
+
+Cette réunion avait pour but d'établir un état de l'avancement du projet et de définir les futurs objectifs.
+
+### Objectifs accomplis
+
+```
+- 
+- 
+- 
+```
+
+### Collaboration (groupe C)
+
+...
+
+---
+
+## Résuné de la journé en quelques photos
+
+<table>
+  <tr>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo9.jpg" width="400"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo10.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo11.jpg" width="400"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo12.jpg" width="400"></td>
+  </tr>
+</table>
+
+
+Dernière mise à jour : Lundi 04 Février 2026 par Nicolas HOEDENAEKEN.
