@@ -11,13 +11,14 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - création des interfaces de MGM.
 - fusionner le côté auth/ldap et la partie DB et connecter le tout a l'Active Directory
 - effectuer le frontend
+- 
+- VPN inter-groupe avec le groupe C
 ```
 
 **Questions** : 
 
 ```
-- 
-- 
+- Quid du VPN inter-groupe
 ```
 
 ## Etat de l'avancement [heure]
