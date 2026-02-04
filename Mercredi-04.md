@@ -29,7 +29,7 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - Pas de connexion internet depuis le firewall
 ```
 
-## ** 16h00 | Réunion du soir: Résumé de la journée**
+## **16h00 | Réunion du soir: Résumé de la journée**
 
 Cette réunion avait pour but d'établir un état de l'avancement du projet et de définir les futurs objectifs.
 
