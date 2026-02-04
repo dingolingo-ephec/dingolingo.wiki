@@ -16,7 +16,6 @@
 ### Infrastructure & Réseau
 - [[Topologie & Plan d'Adressage]]
 - [[Configuration Firewall & VPN]]
-- [[Certificats & Sécurité]]
 
 ### Services Systèmes
 - [[LDAP]]
