@@ -1,4 +1,4 @@
-# Fluxs
+# Fluxs : 
 
 ### 1. Interface : WAN
 
@@ -63,4 +63,20 @@ Pass | TCP | HOST_JUMP | RFC1918 | 22, 3389 | Admin SSH/RDP vers toute l'infra
 Pass | TCP | HOST_JUMP | HOST_ZABBIX | 80/443 | Accès interface Web Zabbix
 Pass | TCP | HOST_JUMP | HOST_LOKI | 3000 | Accès interface Grafana (si sur ce serveur)
 Pass | Any | NET_ADMIN | Any | Any | Accès complet Internet
+
+# Règles : 
+
+## Interface WAN : 
+
+<img alt="rules1" src="https://github.com/user-attachments/assets/89355c42-39a5-4d27-9e2e-1d92cd42c5bd" />
+
+## Interface LAN : 
+
+<img alt="rules2" src="https://github.com/user-attachments/assets/22a886fe-3af8-4132-b140-f7bbb29ee53e" />
+
+<img alt="rules3" src="https://github.com/user-attachments/assets/ae3a4460-d379-4cd1-b757-f398971af675" />
+
+## Interface DMZ : 
+
+<img alt="rules4" src="https://github.com/user-attachments/assets/84d06cc9-0fc6-437c-aad8-a08f9fb536cd" />
 
