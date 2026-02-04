@@ -6,7 +6,7 @@
 
 - [X] Lundi 02
 - [X] Mardi 03
-- [ ] Mercredi 04
+- [X] Mercredi 04
 - [ ] Jeudi 05
 - [ ] Vendredi 06
 
