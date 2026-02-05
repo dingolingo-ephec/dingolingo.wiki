@@ -2,7 +2,7 @@
 
 Nous avons opté pour **Grafana Loki** comme solution de centralisation des logs afin de conserver une trace complète et consultable de tous les événements se déroulant sur notre infrastructure.
 
-<img src="https://grafana.com/media/docs/loki/logo-grafana-loki.png" width="400">
+<img src="https://grafana.com/media/docs/loki/logo-grafana-loki.png" width="200">
 
 ### Architecture retenue
 
