@@ -22,7 +22,7 @@ Notre mission est de fournir une infrastructure **haute disponibilité** et **s�
 **Groupe** : D\
 **Local** : L218
 
-Notre entreprises fait partie d'une multinationale. Nous devons être capable de communiquer avec la société [CrossTalk](www.perdu.com) (groupe C).
+Notre entreprises fait partie d'une multinationale. Nous devons être capable de communiquer avec la société [CrossTalk](https://github.com/toruke/CrossTalk) (groupe C).
 
 >*Note profs : Vous êtes libres de prendre toutes les initiatives que vous jugez pertinentes, et ce sont ces initiatives qui feront la différence.*
 
