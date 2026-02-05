@@ -5,9 +5,11 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 ### Objectifs journaliers : 
 
 ```
-- 
-- 
-- 
+- Configurer le deuxième firewall
+- Configurer l'Active Directory
+- Configurer les sécurités
+- Configurer les systèmes de monitoring
+- Checking des connectivité
 ```
 
 **Questions** : 
