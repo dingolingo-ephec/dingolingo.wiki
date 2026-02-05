@@ -2,7 +2,7 @@
 
 Nous avons choisi **Zabbix** comme solution de monitoring centralisé pour assurer une surveillance proactive et en temps réel de l'ensemble des équipements et services de notre infrastructure.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Zabbix_logo_square.svg" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Zabbix_logo.svg" width="600">
 
 ### Architecture retenue
 
