@@ -49,6 +49,6 @@ a completer a la fin
 
 ### Jeudi 15H
 
-<img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png" width="200">
+<img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure3.png" width="200">
 
 Dernière mise à jour : mercredi 04 Février 2026 par Nicolas HOEDENAEKEN.
