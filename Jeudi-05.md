@@ -32,7 +32,7 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 ### Problèmes rencontrés : 
 
 ```
-- 
+- Pas de connexion avec les agents Zabbix
 - 
 - 
 ```
