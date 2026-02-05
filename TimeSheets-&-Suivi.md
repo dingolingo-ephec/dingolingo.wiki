@@ -43,7 +43,7 @@ a completer a la fin
 
 <img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure1.png" width="200">
 
-### Mercredi 15H
+### Jeudi 8H30
 
 <img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/heure2.png" width="200">
 
