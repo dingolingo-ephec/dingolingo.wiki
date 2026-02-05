@@ -12,39 +12,36 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - Checking des connectivité
 ```
 
-## Etat de l'avancement [heure]
-
-[description]
-
-```
-- 
-- 
-- 
-```
 
 ### Problèmes rencontrés : 
 
 ```
 - Pas de connexion avec les agents Zabbix
-- 
-- 
+- Pas de connexion internet sur l'AD
+- VPN intersites non fonctionnel
+- VPN client-side non fonctionnel
+- FW2 non connecté
 ```
 
-## **[heure] | Réunion du soir: Résumé de la journée**
+## **16h30 | Réunion du soir: Résumé de la journée**
 
 Cette réunion avait pour but d'établir un état de l'avancement du projet et de définir les futurs objectifs.
 
 ### Objectifs accomplis
 
 ```
-- 
-- 
-- 
+- FW2 fonctionnel
+- FW1 fonctionnel
+- Site déployé
+- Active Directory fonctionnel
+- Monitoring installé (Zabbix, Loki, Backup)
+- Sécurité switch L2
+- Sécurité switch L3
 ```
 
 ### Collaboration (groupe C)
 
-...
+Tentative de tunnel VPN intersites, malheureusement cela n'a pas abouti. 
 
 ---
 
