@@ -41,7 +41,7 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 
 ### Collaboration (groupe C)
 
-Tentative de tunnel VPN intersites, malheureusement cela n'a pas abouti. 
+Tentative de tunnel VPN intersites, malheureusement cela n'a pas abouti pour cause non connues. 
 
 ---
 
