@@ -50,4 +50,5 @@
 
 ## Topologie physique
 
-<img alt="dingolingo_schema-physique" src="https://github.com/user-attachments/assets/758c92de-6854-413e-bd9a-96103fd8da35" />
+<img alt="dingolingo-Schema_physique" src="https://github.com/user-attachments/assets/8b5bae88-8dcb-4660-b6bb-6b0db33d9102" />
+
