@@ -12,13 +12,6 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - Checking des connectivité
 ```
 
-**Questions** : 
-
-```
-- 
-- 
-```
-
 ## Etat de l'avancement [heure]
 
 [description]
