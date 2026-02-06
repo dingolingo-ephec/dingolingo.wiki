@@ -59,17 +59,17 @@ Les schémas ont été mis à jour immédiatement durant la session pour reflét
 ```
 ### Avancement général
 ```
-- Mise en place des bases organisationnelles du projet avec l’établissement de la charte et la planification initiale des tâches.
+- Etablissement de la charte et la planification initiale des tâches.
 - Création de l’identité du groupe et des outils de travail : logo, nom du groupe, dépôt GitHub, adresse e-mail professionnelle et environnement OVH.
-- Réservation du nom de domaine dingolingo.eu
-- Début de la préparation du matériel physique et conception du schéma réseau, puis finalisation des schémas techniques.
-- Installation de l’infrastructure de virtualisation : déploiement du routeur Internet, installation et configuration des deux serveurs Proxmox, mise en place du VLAN de management.
-- Validation du schéma réseau lors de la réunion d’infrastructure.
+- Réservation du nom de domaine "dingolingo.eu"
+- Début de la préparation du matériel physique et conception du schéma logique et du schéma physique.
+- Déploiement du routeur Internet, installation et configuration des deux serveurs Proxmox, mise en place du VLAN de management.
+- Validation des schémas réseaux lors de la réunion avec M. Schalkwijk.
 - Vérification de la connectivité complète (communication entre les deux Proxmox, accès LAN et Internet).
 - Début de l’installation des solutions firewall (pfSense) et création initiale des VLAN supplémentaires.
 - Prototype du frontend applicatif.
-- Structuration initiale du wiki et du dépôt GitHub du projet.
-- Premières discussions inter-équipes concernant une éventuelle forêt Active Directory commune et la mise en place d’un tunnel VPN inter-sites.
+- Structure initiale du wiki et du dépôt GitHub du projet.
+- Premières discussions inter-équipes concernant le VPN-Intersite. Une eventuelle forêt Active Directory commune et la mise en place d’un tunnel VPN inter-sites ont été discutés.
 ```
 
 ```
