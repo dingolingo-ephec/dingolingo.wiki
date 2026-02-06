@@ -36,7 +36,7 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 ### Objectifs accomplis
 
 ```
-- Connecter le switch L3 à internet
+- Connection du switch L3 à internet
 - Création et configuration opérationnelle des VLAN ainsi que des interfaces de management.
 - Configuration des routes internes sur pfSense pour permettre la communication entre les environnements Proxmox.
 - Finalisation des règles du premier firewall (FW1) et validation des connexions administration → infrastructure.
