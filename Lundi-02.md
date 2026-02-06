@@ -59,7 +59,7 @@ Les schémas ont été mis à jour immédiatement durant la session pour reflét
 ```
 ### Avancement général
 ```
--Mise en place des bases organisationnelles du projet avec l’établissement de la charte et la planification initiale des tâches.
+- Mise en place des bases organisationnelles du projet avec l’établissement de la charte et la planification initiale des tâches.
 - Création de l’identité du groupe et des outils de travail : logo, nom du groupe, dépôt GitHub, adresse e-mail professionnelle et environnement OVH.
 - Réservation du nom de domaine dingolingo.eu
 - Début de la préparation du matériel physique et conception du schéma réseau, puis finalisation des schémas techniques.
