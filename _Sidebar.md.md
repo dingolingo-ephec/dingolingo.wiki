@@ -19,7 +19,6 @@
 - [[Sécurité]]
 
 ### Services Systèmes
-- [[LDAP]]
 - [[Active Directory]]
 - [[Web]]
 - [[Reverse Proxy]]
