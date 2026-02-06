@@ -31,9 +31,9 @@ Pour assurer la cohérence des rapports, chaque membre doit respecter les conven
 |**Yann V.**|Resp. Admin|37h|Infrastructure, LDAP|
 |**Martin S.**|Équipe Sécu|21h|Firewall, L2|
 |**Julien W.**|Équipe Admin|22h|AD, VMs, Router|
-|**Nicolas H.**|Équipe Rapport|21h|Rapport, DB|
+|**Nicolas H.**|Équipe Rapport|21h|Rapport, WEB|
 |**Mohamed E.**|Équipe Admin|20h|Monitoring, VM, Déploiement|
-|**Corentin M.**|Équipe Web|14h|DB, Management|
+|**Corentin M.**|Équipe Web|14h|WEB, Management|
 |**Saad K.**|Équipe Sécu|24h|Firewall, L3|
 |**Rayane B.**|Équipe Web|32h|Frontend, Backend, Reverse-Proxy|
 |**Quentin H.**|Équipe Rapport|12h|Notes|
