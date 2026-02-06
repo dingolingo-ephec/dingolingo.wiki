@@ -33,10 +33,10 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 ```
 - Finalisation de la configuration de l’interface WAN ainsi que des règles du second firewall (FW2).
 - FW1 fonctionnel
-- Sécurisation du switch Layer 2 et renforcement de la configuration de sécurité du switch Layer 3.
+- Sécurisation du switch Layer 2 et renforcement des sécurités du switch Layer 3.
 - Déploiement et configuration du deuxième pfSense, avec mise en place des interfaces réseau associées.
 - Site déployé
-- Réalisation de plusieurs opérations de troubleshooting général sur l’infrastructure.
+- Troubleshooting général sur l’infrastructure.
 - Déploiement de l’Active Directory, actuellement fonctionnel mais sans accès Internet, ce qui bloque certaines intégrations applicatives.
 - Monitoring installé (Zabbix, Loki, Backup)
 - Mise en place d’un backup journalier de la base de données, stocké au niveau du datacenter.
