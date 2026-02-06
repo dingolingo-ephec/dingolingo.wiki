@@ -53,10 +53,8 @@ Tentative de tunnel VPN intersites, malheureusement cela n'a pas abouti pour cau
     <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo14.jpg" width="400"></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo15.png" width="400"></td>
-    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo16.jpg" width="400"></td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo15.png?raw=true" width="600" style="transform: rotate(90deg);">
+</td>
+    <td><img src="https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/photo16.jpg" width="600"></td>
   </tr>
 </table>
-
-
-Dernière mise à jour : Lundi 04 Février 2026 par Nicolas HOEDENAEKEN.
