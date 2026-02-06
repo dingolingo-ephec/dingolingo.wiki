@@ -45,5 +45,3 @@ Pour assurer la cohérence des rapports, chaque membre doit respecter les conven
 <img alt="image" src="https://github.com/user-attachments/assets/4606cb20-9bb1-40fe-b680-0ea804660fae" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/00c4a446-3031-443f-bf86-88de82091b58" />
-
-Dernière mise à jour : mercredi 04 Février 2026 par Nicolas HOEDENAEKEN.
