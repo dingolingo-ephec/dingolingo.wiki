@@ -119,7 +119,6 @@ Enfin, nous sécurisons la topologie réseau et l'accès physique.
 
 ### Durcissement des équipements (Device Hardening)
 
-*[Description des mesures prises pour sécuriser l'accès aux routeurs et switchs]*
 
 * **Accès distant :** Configuration de SSHv2 uniquement (Telnet désactivé).
 * **Authentification :** Mots de passe chiffrés (service password-encryption) et utilisateurs locaux sécurisés.
@@ -127,9 +126,8 @@ Enfin, nous sécurisons la topologie réseau et l'accès physique.
 
 ### Sécurité de Niveau 2 (Switching)
 
-*[Description des protections contre les attaques locales]*
+
 
 * **Port Security :** Limitation du nombre d'adresses MAC par port.
 * **DHCP Snooping :** Protection contre les serveurs DHCP non autorisés.
 * **Dynamic ARP Inspection (DAI) :** Protection contre l'ARP Spoofing.
-* *[À compléter]*
