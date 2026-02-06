@@ -21,14 +21,6 @@ Pass | Any | NET_EMP | ! RFC1918 | Any | Accès Internet (Tout sauf réseaux pri
 Pass | Any | NET_IT | NET_MGM, NET_ADMIN, NET_DMZ | Any | Accès de IT aux ressources sensibles
 Block | Any | NET_IT,NET_EMP| Any | Any | Bloque l'accès par défaut
 
-Pourquoi cette syntaxe ?
-
-    Destination : Vous sélectionnez votre alias RFC1918 (qui contient 10.0.0.0/8, 192.168.0.0/16, 172.16.0.0/12).
-
-    Invert Match (!): Vous cochez la case "Invert" (ou "Not") dans le champ destination.
-
-    Logique : Le pare-feu comprend : "Si la destination n'est pas un de mes réseaux privés internes, alors c'est forcément Internet. J'autorise."
-
 ### 3. Interface : DMZ (VLAN 80)
 
 Action | Proto | Source | Destination | Port | Description
@@ -66,17 +58,24 @@ Pass | Any | NET_ADMIN | Any | Any | Accès complet Internet
 
 # Règles : 
 
-## Interface WAN : 
+## FW1 (Haut)
 
-<img alt="rules1" src="https://github.com/user-attachments/assets/89355c42-39a5-4d27-9e2e-1d92cd42c5bd" />
+### Interface WAN : 
 
-## Interface LAN : 
+<img alt="image" src="https://github.com/user-attachments/assets/4c0f0a71-0ed8-4480-89db-0dcadba83f6d" />
 
-<img alt="rules2" src="https://github.com/user-attachments/assets/22a886fe-3af8-4132-b140-f7bbb29ee53e" />
 
-<img alt="rules3" src="https://github.com/user-attachments/assets/ae3a4460-d379-4cd1-b757-f398971af675" />
+### Interface LAN : 
 
-## Interface DMZ : 
+<img alt="image" src="https://github.com/user-attachments/assets/79827689-b272-4172-8559-840dde6b5900" />
 
-<img alt="rules4" src="https://github.com/user-attachments/assets/84d06cc9-0fc6-437c-aad8-a08f9fb536cd" />
+<img alt="image" src="https://github.com/user-attachments/assets/336351dc-092c-4855-a402-66fba96169a4" />
+
+
+### Interface DMZ : 
+
+<img alt="image" src="https://github.com/user-attachments/assets/7a1950ab-85c5-462d-8ce7-f4cbb761ff2f" />
+
+
+
 
