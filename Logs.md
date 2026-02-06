@@ -24,6 +24,8 @@ Cette architecture nous permettra de :
 - **Mettre en place des alertes proactives** sur des patterns critiques (ex: échecs d'authentification massifs, erreurs disque, etc.).
 - **Préserver un historique** configurable (7 à 30 jours selon contraintes de stockage) pour les audits et analyses rétrospectives.
 
+<img alt="loki" src="https://github.com/user-attachments/assets/f460d561-fe15-4be9-8b03-ccc36fc21849" />
+
 ### Avantages de cette solution
 
 - **Faible empreinte** : Loki indexe uniquement les labels (clés/valeurs), pas le contenu des logs
