@@ -19,9 +19,7 @@ Bref, j'ai l'impression d'avoir vraiment level-up en sécurité réseau cette se
 
 - **Saâd** : Franchement, cette semaine a été super intense mais hyper formatrice. Avec la team sécu/admin, on a charbonné sur l'infra physique et le cœur de réseau, et ça change vraiment des labs virtuels habituels de se confronter aux vraies galères du matériel. On a passé pas mal de temps à jouer les 'pompiers' pour débugger les connexions et aider les autres à avancer, ce qui nous a obligés à être super réactifs et soudés. L'ambiance de groupe était top, on s'est tous entraidés dès que ça coinçait, et c'est clairement ça qui nous a permis de tenir le coup et de livrer un truc propre malgré la fatigue qui commence à piquer sérieusement.
 
-- **Liam** : J’ai particulièrement apprécié cette semaine de projet, qui s’est révélée extrêmement formatrice et stimulante sur le plan académique comme personnel.
-
-Je demeure toutefois convaincu que l’obsolescence marquée d’une partie du matériel mis à disposition a constitué un frein non négligeable à notre progression, limitant parfois la portée des solutions que nous aurions souhaité concevoir et déployer.
+- **Liam** : J’ai particulièrement apprécié cette semaine de projet, qui s’est révélée extrêmement formatrice et stimulante sur le plan académique comme personnel.Je demeure toutefois convaincu que l’obsolescence marquée d’une partie du matériel mis à disposition a constitué un frein non négligeable à notre progression, limitant parfois la portée des solutions que nous aurions souhaité concevoir et déployer.
 
 - **Nicolas** : Semaine chouette avec un bon groupe. C'était sympa de travailler comme on le souhaite. Par contre, le contenu était trop centré sur le réseau. Dommage pour ceux qui ne font que du développement pour le stage et qui ne souhaitent pas avoir une carrière dans le réseau.
 
