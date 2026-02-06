@@ -21,6 +21,7 @@ Mise au point de l'avancement du travail, établissement des objectifs journalie
 - VPN intersites non fonctionnel
 - VPN client-side non fonctionnel
 - FW2 non connecté
+- Le système d’authentification web reste non fonctionnel, en attente du rétablissement de la connectivité Internet de l’Active Directory.
 ```
 
 ## **16h30 | Réunion du soir: Résumé de la journée**
@@ -30,13 +31,18 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 ### Objectifs accomplis
 
 ```
-- FW2 fonctionnel
+- Finalisation de la configuration de l’interface WAN ainsi que des règles du second firewall (FW2).
 - FW1 fonctionnel
+- Sécurisation du switch Layer 2 et renforcement de la configuration de sécurité du switch Layer 3.
+- Déploiement et configuration du deuxième pfSense, avec mise en place des interfaces réseau associées.
 - Site déployé
-- Active Directory fonctionnel
+- Réalisation de plusieurs opérations de troubleshooting général sur l’infrastructure.
+- Déploiement de l’Active Directory, actuellement fonctionnel mais sans accès Internet, ce qui bloque certaines intégrations applicatives.
 - Monitoring installé (Zabbix, Loki, Backup)
+- Mise en place d’un backup journalier de la base de données, stocké au niveau du datacenter.
 - Sécurité switch L2
 - Sécurité switch L3
+- Organisation interne de l’équipe et lancement de la préparation du support de présentation (PowerPoint) du projet.
 ```
 
 ### Collaboration (groupe C)
