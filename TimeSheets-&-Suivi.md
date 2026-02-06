@@ -8,8 +8,6 @@ Nous utilisons **Clockify** pour le tracking en temps réel.
 - **[Lien d'accès]()**
 - **Responsable du suivi :** Xavier DEVIS
 
-![alt](https://github.com/dingolingo-ephec/dingolingo/blob/main/doc/img1.png)
-
 ## Directives de Saisie
 
 Pour assurer la cohérence des rapports, chaque membre doit respecter les conventions suivantes lors de la saisie de ses activités :
