@@ -41,6 +41,7 @@ Le **DHCP Snooping** permet de lutter contre le *DHCP Flooding* (épuisement du 
 ! Activation globale
 (config)# ip dhcp snooping
 (config)# ip dhcp snooping vlan 10,90
+(config)# ip dhcp snooping limit rate 10
 (config)# no ip dhcp snooping information option
 
 ! Configuration du port de confiance (Vers Routeur/Serveur)
