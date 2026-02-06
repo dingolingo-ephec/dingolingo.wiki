@@ -76,6 +76,33 @@ Pass | Any | NET_ADMIN | Any | Any | Accès complet Internet
 
 <img alt="image" src="https://github.com/user-attachments/assets/7a1950ab-85c5-462d-8ce7-f4cbb761ff2f" />
 
+## FW2 (Bas)
+
+### Interface WAN : 
+
+<img alt="image" src="https://github.com/user-attachments/assets/55cc8cdf-6ccb-403b-a21d-c49fab9a4548" />
+
+### Interface MGM : 
+
+<img alt="image" src="https://github.com/user-attachments/assets/3373a3d3-3764-47c8-8c09-7e46823e875b" />
+
+### Interface AD : 
+
+<img alt="image" src="https://github.com/user-attachments/assets/a3f54cfe-7e03-4e3c-8fd5-9c15715501af" />
+
+### Interface BACKUP : 
+
+<img alt="image" src="https://github.com/user-attachments/assets/1636910e-1683-41a3-b29a-fa1ac672e575" />
+
+### Interface MONIT : 
+
+<img alt="image" src="https://github.com/user-attachments/assets/d3a39baa-28f2-45b4-b6bb-372719b4552d" />
+
+
+
+
+
+
 
 
 
