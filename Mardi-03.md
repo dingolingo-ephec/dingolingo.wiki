@@ -53,13 +53,18 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 ### Objectifs accomplis
 
 ```
-- création d'une DB fonctionnelle.
-- création de l'Active Directory et préparation de LDAP.
-- installation d'un système de monitoring (Zabbix), fonctionnel.
-- installation des règles firewall.
-- installation VPN(OpenVPN)
-- configuration initiale du switch L3
-- création de multiples VMs
+- Installation et configuration initiale de pfSense, avec accès SSH au routeur opérationnel.
+- Correction du schéma réseau suite aux retours pédagogiques.
+- Confirmation du nom de domaine du projet.
+- Création d'une DB fonctionnelle.
+- Développement du backend et mise en place du service LDAP, en attente de l’intégration complète avec l’Active Directory et l’infrastructure applicative.
+- Creation de l'Active Directory
+- Installation d'un système de monitoring (Zabbix), fonctionnel.
+- Rédaction et début d’implémentation des premières règles de firewall.
+- Installation VPN(OpenVPN), actuellement non fonctionnel en attente de la configuration complète de l’interface WAN et de l’installation des paquets nécessaires.
+- Configuration initiale du switch L3
+- Fonctionnement provisoire de l’infrastructure sur le VLAN 1 en attendant la segmentation complète.
+- Création de multiples VMs
 ```
 
 ### Collaboration (groupe C)
