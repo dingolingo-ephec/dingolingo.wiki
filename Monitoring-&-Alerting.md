@@ -42,7 +42,11 @@ Zabbix collectera et supervisera les métriques suivantes :
 - Réplication Active Directory
 - Santé des services DNS/DHCP
 
-<img alt="loki" src="https://github.com/user-attachments/assets/a94586f8-ca43-4414-8701-81092b380b50" />
+<img alt="zbbix1" src="https://github.com/user-attachments/assets/e743ab2d-6b40-48a9-9ec6-e34249ae0bb3" />
+
+<img alt="zabbix2" src="https://github.com/user-attachments/assets/9c9fe8c1-0285-420d-975c-80cdce2f98f2" />
+
+<img alt="zabbix3" src="https://github.com/user-attachments/assets/aef20a6e-9987-47cf-99bf-cd0f022ec9c4" />
 
 ### Objectifs fonctionnels
 
