@@ -39,8 +39,8 @@ Cette réunion avait pour but d'établir un état de l'avancement du projet et d
 - Connexion du switch L3 à internet
 - Création et configuration opérationnelle des VLAN ainsi que des interfaces de management.
 - Configuration des routes internes sur pfSense pour permettre la communication entre les environnements Proxmox.
-- Finalisation des règles du premier firewall (FW1) et validation des connexions administration → infrastructure.
-- Avancer dans le frontend
+- Finalisation des règles du premier firewall (FW1) et des connexions administration → infrastructure.
+- Avancement vers le frontend final
 - Fusion de l'Authentification/LDAP à la DB
 - Création de routes PFSense pour le Vlan 90 (correction du problème de connexion internet)
 ```
