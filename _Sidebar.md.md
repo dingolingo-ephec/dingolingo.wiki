@@ -10,6 +10,7 @@
 - [[Mercredi 04]]
 - [[Jeudi 05]]
 - [[Vendredi 06]]
+- [[Conclusion de la semaine]]
 
 ### Infrastructure & Réseau
 - [[Topologie & Plan d'Adressage]]
