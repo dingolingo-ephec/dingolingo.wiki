@@ -50,10 +50,10 @@ Notre entreprises fait partie d'une multinationale. Nous devons être capable de
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | Coordinateur de Projet | Liam GÉRARD                                                                                                                            |
 | Assistant coordinateur | Corentin MERTENS                                                                                                                                 |
-| Équipe sécurité        | 🫡 Arno STÄRKEL <br><br>Saad ZEBIRI <br><br>Martin STOCQ <br><br>Khasan AKTAMIROV                                                          |
-| Équipe administration  | 🫡 Yann VANDERMEULEN <br><br>Julien WILLEMS <br><br>Quentin HENRARD <br><br>Clément VIER <br><br>Mohamed EL MAZANI <br><br>Rayane BEN LHAJ |
-| Équipe Web             | Clément VIER <br><br>Rayane BEN LHAJ <br><br>Nicolas HOEDENAEKEN                                                                            |
-| Équipe monitoring      | 🫡 Rayane BEN LHAJ                                                                                                                         |
+| Équipe sécurité        | 🫡 Arno STÄRKEL <br><br>Saad ZEBIRI <br><br>Martin STOCQ                                                           |
+| Équipe administration  | 🫡 Yann VANDERMEULEN <br><br>Julien WILLEMS <br><br>Quentin HENRARD <br><br>Clément VIER <br><br>Khasan AKTAMIROV <br><br>Rayane BEN LHAJ |
+| Équipe Web             | 🫡 Rayane BEN LHAJ <br><br>Nicolas HOEDENAEKEN   <br><br>Corentin Mertens                                                                         |
+| Équipe monitoring      | 🫡 Mohamed El Mazani                                                                                                                         |
 > 🫡 : Responsable de l'équipe
 
 ### Responsabilité spécifique
